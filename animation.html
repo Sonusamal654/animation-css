@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+             width:100vh;
+             height: 100vh;
+             background-color: bisque;
+             border:2px solid black;
+             box-sizing: border-box;
+        }
+        .box{
+            height:30px;
+            width:30px;
+            border: 2px solid black;
+            background-color: brown;
+            position :relative;
+             animation-name:rightmovement;
+            animation-duration: 2s;
+            animation-iteration-count: 6;
+            animation-delay: 2s;
+            animation-timing-function: linear; 
+             transition-property: color; 
+            transition-duration: 4s;
+            transition-delay: 2;
+            transition-timing-function: linear;
+            transform: translateX(100px);
+        }
+        @keyframes rightmovement{
+            from{
+                top:0;
+                left:0;
+            }
+            to{
+                top:0;
+                left:500px;
+            }
+        }
+        .box:hover{
+             background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">sonu</div>
+    </div>
+</body>
+</html>

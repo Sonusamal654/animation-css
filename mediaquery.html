@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mediaquery.css">
+    <style>
+        .container{
+            display:flex;
+        }
+         .box{
+            background-color: brown;
+            height:80px;
+            width:50%;
+            border:3px solid black;
+         }
+         .box1{
+             background-color: brown;
+            height:80px;
+            width:50%;
+            border:3px solid black;
+         }
+         @media  (min-width:280px){
+            .container{
+                flex-direction: column;
+            } 
+         }
+         @media(max-width:280px){
+            .container{
+                flex-direction: row;
+            }
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+<div class="box"> hello jee </div>
+<div class="box1">hello sonu</div>
+</div>
+</body>
+
+</html>
